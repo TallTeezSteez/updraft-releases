@@ -1,10 +1,10 @@
 {
-  "version": "0.8.2",
-  "notes": "## Updraft 0.8.2\r\n\r\nSame Updraft as 0.8.1. The only change is behind the scenes: the download now has a name that never changes, so the link on the website always gets the newest version.\r\n\r\n### Fixed\r\n- **Fixed: one download link for good.** The newest installer is always `Updraft-Setup.exe` (Windows) and `Updraft-Mac.dmg` (Mac). Updates work the same as before.",
-  "file": "Updraft-Setup-0.8.2.exe",
-  "url": "https://github.com/TallTeezSteez/updraft-releases/releases/download/v0.8.2/Updraft-Setup-0.8.2.exe",
-  "sha256": "548ea3caa82021666a3ebf62ff271e9f9e9301c95a447272511737e42e7ba288",
-  "size": 332815005,
-  "releasedAt": "2026-11-17T02:33:12.527Z",
-  "signature": "uYd6rOybz9dGLwXGYA7QQVlGq84lvnqFZc4AEqChTullTpXPjqxWWPwgkxMZ1o0t2yW0AJnp+uacJ2xqMp6tBQ=="
+  "version": "0.8.3",
+  "notes": "## Updraft 0.8.3\r\n\r\nUpdraft is back to what it does best: dictation. Screenshots and screen recording are gone, and the app is smaller for it.\r\n\r\n### Improved\r\n- **Simpler pill.** The pill is back to two buttons: Dictate and Meeting.\r\n- **Scratchpad has its own spot.** Captures is gone from the left menu. Scratchpad gets its own button (Ctrl+3). It still hides once its notes have moved to Drift.\r\n- **Smaller app.** The screenshot, screen recording and text-reading parts are removed, so there's less to download and less running in the background.\r\n\r\n### Fixed\r\n- **The pill shows in Teams and Zoom shares again.** Before, it hid while Screenshots or Screen recording was on.\r\n\r\n### Good to know\r\n- Screenshots and recordings you already saved stay on your computer. Nothing is deleted.\r\n- Meeting notes, to-dos and Scratchpad still go to Drift the same as before.",
+  "file": "Updraft-Setup-0.8.3.exe",
+  "url": "https://github.com/TallTeezSteez/updraft-releases/releases/download/v0.8.3/Updraft-Setup-0.8.3.exe",
+  "sha256": "a1d495542bdd36035b293781e293cb6116bac4a7028f5c8ffa885c9817241b3f",
+  "size": 330447924,
+  "releasedAt": "2026-11-30T19:30:42.627Z",
+  "signature": "zBKLr//8QeaP0fun6tQC4kOmjx7rE822JQ0DrWLh2xGdeenxh6z0mpG472qClUmu2SyCMqI44rTSeoVS6StPDg=="
 }
